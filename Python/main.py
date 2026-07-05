@@ -1,0 +1,1 @@
+print("Hello! My Retail Sales Project Started Successfully.")
